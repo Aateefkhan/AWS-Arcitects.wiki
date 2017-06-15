@@ -4,6 +4,8 @@ Copy the following python script and create a lambda function with execution sch
 
 Here is the python code for snapshot delete.
 
+
+
 import boto3
 import re
 import datetime
